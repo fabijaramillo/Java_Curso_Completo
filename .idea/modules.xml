@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/Cadenas/Cadenas.iml" filepath="$PROJECT_DIR$/Cadenas/Cadenas.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Java.iml" filepath="$PROJECT_DIR$/.idea/Java.iml" />
       <module fileurl="file://$PROJECT_DIR$/IntroduccionJava/JavaHolaMundo/JavaHolaMundo.iml" filepath="$PROJECT_DIR$/IntroduccionJava/JavaHolaMundo/JavaHolaMundo.iml" />
@@ -9,6 +10,9 @@
       <module fileurl="file://$PROJECT_DIR$/Netbeans/Netbeans.iml" filepath="$PROJECT_DIR$/Netbeans/Netbeans.iml" />
       <module fileurl="file://$PROJECT_DIR$/IntroduccionJava/Presentate/Presentate.iml" filepath="$PROJECT_DIR$/IntroduccionJava/Presentate/Presentate.iml" />
       <module fileurl="file://$PROJECT_DIR$/Variables/Variables.iml" filepath="$PROJECT_DIR$/Variables/Variables.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/Variables.iml" filepath="$PROJECT_DIR$/Variables.iml" />
+>>>>>>> ae138d401d8492899433397f8881cc69af7016d3
     </modules>
   </component>
 </project>
